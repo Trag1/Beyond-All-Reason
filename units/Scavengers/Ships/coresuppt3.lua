@@ -1,7 +1,7 @@
 return {
 	coresuppt3 = {
-		maxacc = 0.028,
-		maxdec = 0.028,
+		maxacc = 0.021,
+		maxdec = 0.021,
 		buildangle = 16384,
 		energycost = 600000,
 		metalcost = 30000,
@@ -28,7 +28,7 @@ return {
 		sightdistance = 700,
 		turninplace = true,
 		turninplaceanglelimit = 90,
-		turnrate = 210,
+		turnrate = 175,
 		waterline = 0,
 		customparams = {
 			unitgroup = "weapon",
